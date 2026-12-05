@@ -1,0 +1,23 @@
+{
+ "symbol": "NDX",
+ "spot": 26895.39,
+ "spot_epoch": 1796418899,
+ "updated_epoch": 1796437689,
+ "updated_utc": "2026-12-05T02:28:09Z",
+ "net_gex": -922565980.57,
+ "regime": "negative",
+ "gamma_flip": 27499.57,
+ "call_wall": 27500.0,
+ "put_wall": 26000.0,
+ "options_used": 2647,
+ "mag1": 27000.0,
+ "mag1_gex": -560894759.68,
+ "mag2": 25850.0,
+ "mag2_gex": 521037523.08,
+ "mag3": 26000.0,
+ "mag3_gex": -322836382.83,
+ "mag4": 26200.0,
+ "mag4_gex": -246666382.58,
+ "mag5": 27400.0,
+ "mag5_gex": 149084872.29
+}
