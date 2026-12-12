@@ -1,0 +1,23 @@
+{
+ "symbol": "GLD",
+ "spot": 341.54,
+ "spot_epoch": 1797022799,
+ "updated_epoch": 1797051570,
+ "updated_utc": "2026-12-12T04:59:30Z",
+ "net_gex": 4007262.73,
+ "regime": "positive",
+ "gamma_flip": 341.41,
+ "call_wall": 350.0,
+ "put_wall": 340.0,
+ "options_used": 1196,
+ "mag1": 340.0,
+ "mag1_gex": -29773088.4,
+ "mag2": 335.0,
+ "mag2_gex": -22418029.62,
+ "mag3": 350.0,
+ "mag3_gex": 19284588.83,
+ "mag4": 355.0,
+ "mag4_gex": 16027569.48,
+ "mag5": 330.0,
+ "mag5_gex": -14153512.46
+}
